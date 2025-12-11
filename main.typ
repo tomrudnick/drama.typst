@@ -28,13 +28,13 @@ template) = {
     paper: paper,
     characters: 
     (
-      (description: "", characters: (emilia)),
-      (description: "Eltern der Emilia", characters: (odoardo, claudia)),
-      (description: "Prinz von Guastalla", characters: (prinz)),
-      (description: "Kammerherr des Prinzen", characters: (marinelli)),
-      (description: "einer von des Prinzen Räten", characters: (camillo)),
-      (description: "Maler",  characters: (conti)),
-      (description: "", characters: (appiani, orsina, angelo, kammerdiener))
+      (description: "", characters: (emilia,)),
+      (description: "Eltern der Emilia", characters: (odoardo, claudia,)),
+      (description: "Prinz von Guastalla", characters: (prinz,)),
+      (description: "Kammerherr des Prinzen", characters: (marinelli,)),
+      (description: "einer von des Prinzen Räten", characters: (camillo,)),
+      (description: "Maler",  characters: (conti,)),
+      (description: "", characters: (appiani, orsina, angelo, kammerdiener,))
     )
   )
 }
